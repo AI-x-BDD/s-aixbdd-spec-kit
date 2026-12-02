@@ -34,15 +34,18 @@
 | `idea-assess` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 寫規格前評估構想值不值得做，寫成 `specs/ideas/<slug>/assessment.md`，結論為 go、needs-clarification 或 kill；go 時附可貼上的 `s-specify` 指令（未驗證） |
 | `clarify` | [Waterball-Software-Academy/aixbdd](https://github.com/Waterball-Software-Academy/aixbdd)，Apache-2.0，原樣複製 | 需求訪談，供其他 Skill 委派 |
 
-### 三種流程的入口
+### 四種流程的入口
 
-| 流程 | 什麼時候用 | 第一個 Skill | 步驟說明 |
+每種流程有一個流程檔。把第 2 行改成你的內容，再用 `/goal` 搭配整個檔案的內容執行。（未驗證：流程檔還沒有實際跑過。）
+
+| 流程 | 什麼時候用 | 流程檔 | 用到的 Skill |
 |---|---|---|---|
-| 構想評估 | 有一個構想，還沒決定要不要做 | `idea-assess` | [runbook 第 11 節](docs/dev/迭代-runbook.md#11-構想評估流程) |
-| 迭代 | 已決定要做一個新功能 | `s-specify` | [runbook 第 4 節](docs/dev/迭代-runbook.md#4-一次迭代的步驟) |
-| 錯誤修正 | 程式和已同意的文件不一致 | `bug-assess` | [runbook 第 10 節](docs/dev/迭代-runbook.md#10-錯誤修正流程) |
+| 建立功能 | 已決定要做一個新功能 | [`docs/flows/build.md`](docs/flows/build.md) | `s-specify` → `technical-research` → `system-analysis` → `tasks` → `analyze` → `implement` → `converge` |
+| 修復異常 | 既有行為壞了，要找原因並修正 | [`docs/flows/bugfix.md`](docs/flows/bugfix.md) | `bug-assess` → `bug-fix` → `bug-test` |
+| 評估構想 | 有一個構想，還沒決定要不要做 | [`docs/flows/idea.md`](docs/flows/idea.md) | `idea-assess` |
+| 自訂流程 | 要新增或改變流程、Skill 或產出物的規則 | [`docs/flows/custom.md`](docs/flows/custom.md) | `skill-engineering`、`constitution` |
 
-只改既有 spec 目錄的 Planner 產出時，可以走 runbook 第 4 節的「小變更路徑」。
+課程作業的迭代另有 [迭代 runbook](docs/dev/迭代-runbook.md)，多了迭代紀錄、Skill 表現檢查與小變更路徑（第 4 節）。
 
 ### SDD 流程
 
