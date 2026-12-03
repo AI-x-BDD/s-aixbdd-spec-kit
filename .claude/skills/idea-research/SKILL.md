@@ -1,6 +1,6 @@
 ---
 name: idea-research
-description: （未驗證）評估構想的第 2 步，要為已收件的構想查證證據時使用：讀 intake.md，查證使用者與需求、先例、市場與現況、資料與限制，一定寫出反對這個構想的證據，可抓取公開的 https 網頁並記錄每個網址的抓取結果，寫成 specs/ideas/ 底下各 slug 目錄中的 research.md；需要先有 intake.md，完成後下一步是 idea-define。觸發關鍵字：idea-research、構想研究、證據研究、反對證據、research.md。分流：還沒有 intake.md、要先把構想收件時改用 idea-intake；要寫問題定義改用 idea-define；要一次跑完收件到判定 5 步改用 idea-assess；只需訪談釐清需求改用 clarify；已有 spec 要做技術選型改用 technical-research。
+description: 評估構想的第 2 步，要為已收件的構想查證證據時使用：讀 intake.md，查證使用者與需求、先例、市場與現況、資料與限制，一定寫出反對這個構想的證據，可抓取公開的 https 網頁並記錄每個網址的抓取結果，寫成 specs/ideas/ 底下各 slug 目錄中的 research.md；需要先有 intake.md，完成後下一步是 idea-define。觸發關鍵字：idea-research、構想研究、證據研究、反對證據、research.md。分流：還沒有 intake.md、要先把構想收件時改用 idea-intake；要寫問題定義改用 idea-define；要一次跑完收件到判定 5 步改用 idea-assess；只需訪談釐清需求改用 clarify；已有 spec 要做技術選型改用 technical-research。
 ---
 
 # SOP

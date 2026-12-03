@@ -1,6 +1,6 @@
 ---
 name: idea-intake
-description: （未驗證）寫規格前評估構想的第 1 步：有一個構想（文字、網址或專案路徑），要先收件成 specs/ideas/ 底下各 slug 目錄中的 intake.md 時使用；只整理構想原文、重述、提出者與背景和初步未知事項，不評估、不設計方案。完成後下一步執行 idea-research。觸發關鍵字：idea-intake、構想收件、收件構想、intake.md。分流：要查證研究改用 idea-research；要一次跑完收件、研究、問題定義、方案構想與判定 5 步改用 idea-assess；已決定要做、要寫 spec.md 時改用 s-specify；只需訪談釐清需求、不產出收件檔案時改用 clarify。
+description: 寫規格前評估構想的第 1 步：有一個構想（文字、網址或專案路徑），要先收件成 specs/ideas/ 底下各 slug 目錄中的 intake.md 時使用；只整理構想原文、重述、提出者與背景和初步未知事項，不評估、不設計方案。完成後下一步執行 idea-research。觸發關鍵字：idea-intake、構想收件、收件構想、intake.md。分流：要查證研究改用 idea-research；要一次跑完收件、研究、問題定義、方案構想與判定 5 步改用 idea-assess；已決定要做、要寫 spec.md 時改用 s-specify；只需訪談釐清需求、不產出收件檔案時改用 clarify。
 ---
 
 # SOP

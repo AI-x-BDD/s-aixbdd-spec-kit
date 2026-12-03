@@ -1,6 +1,6 @@
 ---
 name: idea-decide
-description: （未驗證）評估構想的第 5 步，要對已有方案構想的構想下判定時使用：讀 intake.md、research.md、problem.md 與 concept.md，為 6 項準則評級並判定 go、needs-clarification 或 kill，寫成 specs/ideas/ 底下各 slug 目錄中的 decision.md；go 時附可直接貼上的 s-specify 指令，由使用者決定是否採用並手動交接，本 Skill 不執行 s-specify；需要先有 concept.md。觸發關鍵字：idea-decide、構想判定、go／kill 判定、值不值得做、decision.md。分流：還沒有 concept.md 時改用 idea-shape（更前面的檔案缺少時改用 idea-intake、idea-research 或 idea-define）；一次跑完收件到判定 5 步改用 idea-assess；已決定要做、要寫 spec.md 時改用 s-specify；只需訪談釐清需求改用 clarify；評估錯誤回報改用 bug-assess。
+description: 評估構想的第 5 步，要對已有方案構想的構想下判定時使用：讀 intake.md、research.md、problem.md 與 concept.md，為 6 項準則評級並判定 go、needs-clarification 或 kill，寫成 specs/ideas/ 底下各 slug 目錄中的 decision.md；go 時附可直接貼上的 s-specify 指令，由使用者決定是否採用並手動交接，本 Skill 不執行 s-specify；需要先有 concept.md。觸發關鍵字：idea-decide、構想判定、go／kill 判定、值不值得做、decision.md。分流：還沒有 concept.md 時改用 idea-shape（更前面的檔案缺少時改用 idea-intake、idea-research 或 idea-define）；一次跑完收件到判定 5 步改用 idea-assess；已決定要做、要寫 spec.md 時改用 s-specify；只需訪談釐清需求改用 clarify；評估錯誤回報改用 bug-assess。
 ---
 
 # SOP

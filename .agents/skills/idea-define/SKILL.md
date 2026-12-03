@@ -1,6 +1,6 @@
 ---
 name: idea-define
-description: （未驗證）評估構想的第 3 步，寫規格之前使用：讀 intake.md 與 research.md，寫出問題陳述、使用者、目標、非目標、成功指標與不做的代價，不寫方案，寫成 specs/ideas/ 底下各 slug 目錄中的 problem.md；需要先有 research.md，下一步執行 idea-shape。觸發關鍵字：idea-define、問題定義、定義問題、成功指標、problem.md。分流：還沒有 intake.md 時改用 idea-intake；還沒有 research.md 時改用 idea-research；要寫方案構想改用 idea-shape；要判定 go 或 kill 改用 idea-decide；一次跑完收件到判定 5 步改用 idea-assess；已決定要做、要寫 spec.md 時改用 s-specify。
+description: 評估構想的第 3 步，寫規格之前使用：讀 intake.md 與 research.md，寫出問題陳述、使用者、目標、非目標、成功指標與不做的代價，不寫方案，寫成 specs/ideas/ 底下各 slug 目錄中的 problem.md；需要先有 research.md，下一步執行 idea-shape。觸發關鍵字：idea-define、問題定義、定義問題、成功指標、problem.md。分流：還沒有 intake.md 時改用 idea-intake；還沒有 research.md 時改用 idea-research；要寫方案構想改用 idea-shape；要判定 go 或 kill 改用 idea-decide；一次跑完收件到判定 5 步改用 idea-assess；已決定要做、要寫 spec.md 時改用 s-specify。
 ---
 
 # SOP

@@ -31,12 +31,12 @@
 | `skill-derive-rule`、`skill-derive-template`、`skill-derive-script` | 自建（第二份作業） | 為 SOP 步驟抽出部位 |
 | `bug-assess`、`bug-fix`、`bug-test` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) bug extension 的衍生內容（MIT） | 錯誤修正流程：評估、修正、實測 |
 | `converge` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 `speckit.converge` 的衍生內容（MIT） | 實作後對照程式找出缺口，寫成 `convergence.md`；缺口由 `tasks` 附加模式寫成 Convergence Phase |
-| `idea-assess` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 依序執行 5 個 `idea-*` 指令，寫規格前評估構想值不值得做；判定寫在 `specs/ideas/<slug>/decision.md`，結論為 go、needs-clarification 或 kill；go 時附可貼上的 `s-specify` 指令（未驗證） |
-| `idea-intake` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 構想評估第 1 步：收件，寫成 `specs/ideas/<slug>/intake.md`（未驗證） |
-| `idea-research` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 構想評估第 2 步：證據研究（含反對證據），寫成 `research.md`（未驗證） |
-| `idea-define` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 構想評估第 3 步：問題定義，寫成 `problem.md`（未驗證） |
-| `idea-shape` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 構想評估第 4 步：2～3 個方案並推薦一個，寫成 `concept.md`（未驗證） |
-| `idea-decide` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 構想評估第 5 步：判定 go、needs-clarification 或 kill，寫成 `decision.md`；go 時附可貼上的 `s-specify` 指令（未驗證） |
+| `idea-assess` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 依序執行 5 個 `idea-*` 指令，寫規格前評估構想值不值得做；判定寫在 `specs/ideas/<slug>/decision.md`，結論為 go、needs-clarification 或 kill；go 時附可貼上的 `s-specify` 指令 |
+| `idea-intake` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 構想評估第 1 步：收件，寫成 `specs/ideas/<slug>/intake.md` |
+| `idea-research` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 構想評估第 2 步：證據研究（含反對證據），寫成 `research.md` |
+| `idea-define` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 構想評估第 3 步：問題定義，寫成 `problem.md` |
+| `idea-shape` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 構想評估第 4 步：2～3 個方案並推薦一個，寫成 `concept.md` |
+| `idea-decide` | 自建，含 [github/spec-kit](https://github.com/github/spec-kit) v1.4.2 assess extension 的衍生內容（MIT） | 構想評估第 5 步：判定 go、needs-clarification 或 kill，寫成 `decision.md`；go 時附可貼上的 `s-specify` 指令 |
 | `clarify` | [Waterball-Software-Academy/aixbdd](https://github.com/Waterball-Software-Academy/aixbdd)，Apache-2.0，原樣複製 | 需求訪談，供其他 Skill 委派 |
 
 ### 四種流程的入口

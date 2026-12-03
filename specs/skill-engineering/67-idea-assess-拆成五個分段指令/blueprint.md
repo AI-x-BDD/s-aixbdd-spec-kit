@@ -343,3 +343,20 @@ description 要點：要在寫規格前一次跑完構想評估時使用；依�
 - 未涵蓋：S1、S4 的結論都是 needs-clarification，go 路徑（E9 的 `s-specify` 指令區塊）這次沒有實跑；判定 RuleFile 的 go 相關 Rule 只改用詞，內容與第 61 號紀錄驗收過的版本相同（先前回報，尚未重驗）。
 - 觀察（非 Skill 問題）：S2(a) 的驗收子代理沒有輸出第 1、2 則的回報全文，只轉述應有內容；S3 的子代理有照最後一步實際寫出回報。判斷為驗收執行者的省略，不修改 Skill。
 - 個案驗收條件：無。
+
+## 9. 使用者驗證
+
+- 結果：使用者 2026-12-03 回覆「idea 系列驗證通過」。6 個 Skill 的 description 已移除「（未驗證）」。
+- 執行環境：pi；每個測試構想都在全新的 pi 對話執行，構想 2 補測與構想 3 由另一個 pi session 以 herdr 開新 pane 代送，執行中沒有代答。
+
+| 路徑 | 構想與 slug | 結果 | 依據 |
+| ---- | ----------- | ---- | ---- |
+| go | 未驗證 Skill 清單，`unverified-skill-list` | 通過 | `decision.md` 結論 go、附 `s-specify` 指令；後續做出 `scripts/unverified-skills.sh`（commit `dcaedd2`） |
+| needs-clarification | Steve 列出未成文小節並建議下一節，`next-lesson-to-write` | 通過 | 第一版 `decision.md` 有阻擋問題，每題標出要修改的檔案（`problem.md`、`concept.md`）；修正前提後結論改為 go，`s-specify` 指令可直接使用（commit `f7df9b0`、`5f0bdfd`） |
+| 修改後重跑 | 同上，全新對話執行 `/skill:idea-define slug=next-lesson-to-write` 並回答「覆寫」 | 通過 | 只詢問一次覆寫；只有 `problem.md` 改變；回報列出 `concept.md`、`decision.md` 與 `idea-shape`、`idea-decide` 可能需要重跑；測後以 `git restore` 還原 |
+| kill | 從零訓練一個大型語言模型，專門把課程逐字稿寫成文章，`train-own-llm` | 通過 | `decision.md` 結論 kill、檔頭推薦方案「無（kill）」；決定性理由寫出符合的兩個 kill 條件、評級與來源；`concept.md` 保留推薦；執行中沒有提問 |
+
+- 發現並已修正：`idea-research` 第一版把交接文件的歷史段落當成現況，新增 Rule 4「專案檔案互相矛盾時以較新的紀錄為準」（commit `4599766`）。Rule 4 尚未在實際執行時觸發。
+- 觀察，尚未處理：`idea-define` 補測時讀了 SOP 規定以外的檔案（Steve 的 `SKILL.md` 與 git 紀錄），並據此改寫利害關係人描述。
+- 作廢：交接文件原本的構想 3「逐字稿自動加時間碼」不是要測的構想，產出已刪除。
+- 待辦：Rule 4 的修改依交接文件應另開紀錄目錄，尚未補。

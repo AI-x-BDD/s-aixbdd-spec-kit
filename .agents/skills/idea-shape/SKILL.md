@@ -1,6 +1,6 @@
 ---
 name: idea-shape
-description: （未驗證）評估構想的第 4 步：已有 specs/ideas/ 底下某個構想的 research.md 與 problem.md，要寫出方案時使用；讀兩個檔案，寫出 2～3 個做法或投入規模不同的方案、推薦一個並說明理由，列出不在範圍內的項目與待驗證的假設，寫成同目錄的 concept.md，只新增或覆寫這一個檔案；需要先有 problem.md，沒有時回報先執行 idea-define 並停止，完成後下一步執行 idea-decide。使用者提到 idea-shape、方案構想、構想方案、推薦方案、concept.md 時使用。分流：要寫問題陳述、目標與成功指標時改用 idea-define；要判定 go／needs-clarification／kill 時改用 idea-decide；要一次跑完收件到判定 5 步時改用 idea-assess；已決定要做、要寫 spec.md 時改用 s-specify。
+description: 評估構想的第 4 步：已有 specs/ideas/ 底下某個構想的 research.md 與 problem.md，要寫出方案時使用；讀兩個檔案，寫出 2～3 個做法或投入規模不同的方案、推薦一個並說明理由，列出不在範圍內的項目與待驗證的假設，寫成同目錄的 concept.md，只新增或覆寫這一個檔案；需要先有 problem.md，沒有時回報先執行 idea-define 並停止，完成後下一步執行 idea-decide。使用者提到 idea-shape、方案構想、構想方案、推薦方案、concept.md 時使用。分流：要寫問題陳述、目標與成功指標時改用 idea-define；要判定 go／needs-clarification／kill 時改用 idea-decide；要一次跑完收件到判定 5 步時改用 idea-assess；已決定要做、要寫 spec.md 時改用 s-specify。
 ---
 
 # SOP

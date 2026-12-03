@@ -1,6 +1,6 @@
 ---
 name: idea-assess
-description: （未驗證）有一個產品或功能構想、要在寫規格之前一次跑完構想評估時使用：依序執行 idea-intake、idea-research、idea-define、idea-shape、idea-decide 5 個指令，5 個指令之間不向使用者提問，在 specs/ideas/ 底下各 slug 目錄產出 intake.md、research.md、problem.md、concept.md、decision.md，最後回報結論（go、needs-clarification 或 kill）、推薦方案與整體證據信心；本 Skill 自己不寫評估內容，也不執行 s-specify。觸發關鍵字：idea-assess、構想評估、評估構想、選題評估、值不值得做、一次跑完構想評估。分流：只想執行或重跑其中一步時改用對應的 idea-intake、idea-research、idea-define、idea-shape 或 idea-decide；已決定要做、要寫 spec.md 時改用 s-specify；只需訪談釐清需求、不產出評估檔案時改用 clarify；已有 spec 要做技術選型改用 technical-research；評估錯誤回報改用 bug-assess。
+description: 有一個產品或功能構想、要在寫規格之前一次跑完構想評估時使用：依序執行 idea-intake、idea-research、idea-define、idea-shape、idea-decide 5 個指令，5 個指令之間不向使用者提問，在 specs/ideas/ 底下各 slug 目錄產出 intake.md、research.md、problem.md、concept.md、decision.md，最後回報結論（go、needs-clarification 或 kill）、推薦方案與整體證據信心；本 Skill 自己不寫評估內容，也不執行 s-specify。觸發關鍵字：idea-assess、構想評估、評估構想、選題評估、值不值得做、一次跑完構想評估。分流：只想執行或重跑其中一步時改用對應的 idea-intake、idea-research、idea-define、idea-shape 或 idea-decide；已決定要做、要寫 spec.md 時改用 s-specify；只需訪談釐清需求、不產出評估檔案時改用 clarify；已有 spec 要做技術選型改用 technical-research；評估錯誤回報改用 bug-assess。
 ---
 
 # SOP
