@@ -34,14 +34,14 @@
    /idea-decide
    ```
 
-3. 構想 3 用一次跑完：
+3. 構想 3 用一次跑完（2026-12-03 更正；原本的時間碼構想 `transcript-timecode` 已作廢）：
 
    ```
-   /idea-assess "做一個工具，幫課程逐字稿自動加上時間碼" slug=transcript-timecode
+   /skill:idea-assess "從零訓練一個大型語言模型，專門把課程逐字稿寫成文章" slug=train-own-llm
    ```
 
 4. 使用者回覆「idea 系列驗證通過」後：用 `skill-form-description` 移除 6 個 Skill 說明開頭的「（未驗證）」，在 `.agents/skills/` 修改後執行 `scripts/sync-skills.sh --from agents` 與 `--check`；README 的 Skill 表同步移除「未驗證」；在 67 號藍圖記下使用者驗證紀錄。commit 前先問使用者。
-5. 使用者指出某個檔案不對時：用 `skill-engineering` 優化模式處理，新開紀錄目錄，不在 67 號紀錄上追加。
+5. 使用者指出某個檔案不對時：用 `skill-engineering` 優化模式處理，新開紀錄目錄，不在 67 號紀錄上追加。本次發現的 `idea-research` 問題已補記在 [`specs/skill-engineering/69-idea-research-矛盾檔案以較新紀錄為準/rca-report.md`](../../specs/skill-engineering/69-idea-research-矛盾檔案以較新紀錄為準/rca-report.md)。
 
 ## 4. 建議使用的 Skill
 

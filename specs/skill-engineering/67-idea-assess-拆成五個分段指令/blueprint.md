@@ -359,4 +359,4 @@ description 要點：要在寫規格前一次跑完構想評估時使用；依�
 - 發現並已修正：`idea-research` 第一版把交接文件的歷史段落當成現況，新增 Rule 4「專案檔案互相矛盾時以較新的紀錄為準」（commit `4599766`）。Rule 4 尚未在實際執行時觸發。
 - 觀察，尚未處理：`idea-define` 補測時讀了 SOP 規定以外的檔案（Steve 的 `SKILL.md` 與 git 紀錄），並據此改寫利害關係人描述。
 - 作廢：交接文件原本的構想 3「逐字稿自動加時間碼」不是要測的構想，產出已刪除。
-- 待辦：Rule 4 的修改依交接文件應另開紀錄目錄，尚未補。
+- Rule 4 的紀錄已補在 `specs/skill-engineering/69-idea-research-矛盾檔案以較新紀錄為準/rca-report.md`。
