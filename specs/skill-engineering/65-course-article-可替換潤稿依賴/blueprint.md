@@ -75,3 +75,12 @@ S1～S3 以 Pi 1.6.0、`openai/gpt-6-luna`、`medium` 在 `/tmp/course-polish.dV
 - 真實逐字稿從頭重跑：第一次遇到 Claude 寫入許可受阻；第二次完成筆記、草稿與 `shuorenhua 2.5.0` 潤稿，在交付前逾時（嘗試使用的 `cp` 被權限拒絕）。另開新程序由已潤稿全文接續 Phase 3 第 6～7 步，留下 `fresh/out/check-log.md` 和 `article.md`。新稿第 25 行的開車比喻角色對應來源；第 37 行保留延遲限制的適用條件與確定程度，第 43 行保留「最大的失敗模式之一」。執行者重算正文 2,292 字，筆記引句 25 段逐字相符。以上為分段驗證，之後另加單次完整重跑。
 - 單次完整重跑：沿用 Claude Code Sonnet、medium，限制以 Write 或 Edit 寫入暫存 `out/`。同一程序從逐字稿走完規劃、筆記、`shuorenhua 2.5.0` 潤稿、來源終檢與交付。獨立重驗正文 2,333 字、43 段筆記引句逐字相符；另回查正文第 27、39、45 行，分別確認開車比喻的角色、延遲限制的條件、失敗模式的範圍均與來源相符。結果保存在 `full.jsonl`、`full/out/article.md` 和 `full/out/source-check.md`。本次要求的兩項驗證均已完成。
 - 記錄根目錄 `/tmp/course-source-check.PdZi36/`；`challenge3.jsonl`、`fresh2.jsonl`、`fresh-finish.jsonl` 保存工具與結果。驗收直接使用既有 Claude 登入，未另存登入憑證。同步一致、結構診斷 0 error／0 warning，`git diff --check` 通過；私有文章與筆記雜湊相符。未重跑章級、切換或缺檔情境；未推送。
+
+## 9. 使用者驗證
+
+- 結果：使用者 2026-12-04 回覆「course-article 通過」。description 已移除「（未驗證）」。
+- 依據：使用者讀過私有 repo 的兩篇真實產出：
+  - `articles/intro-to-ai-agents/course-article-s1/article.md`（第 2 章第 1 節，概念課，中型文章約 2,300 字；使用者先前已確認文風）。
+  - `articles/create-an-agent-with-openai-sdk/steve-v1/article.md`（第 2 章第 2 節，操作課，Steve 委派產出，短文）。
+- 第 2 篇「內容偏少」的判斷：助理逐段對照逐字稿，課程的教學重點（安裝與金鑰、`ai` 套件與 OpenAI adapter、system prompt、模型選擇、`runAgent` 三個參數、`generateText`、`dotenv/config`、`npx tsx` 執行、非串流、模型回答）都已寫入；篇幅短是因為本節只示範一次模型呼叫，且 Rule「不得為了湊字數而增加逐字稿沒有的內容」限制補寫。
+- 已知限制，使用者接受：操作課的逐字稿沒有完整程式碼，文章不附可複製的程式碼；講師結尾「做出 agent 不難，做出好的 agent 非常難」沒有寫入。若要附程式碼，需要另外提供課程程式檔作為來源，屬於未來擴充需求。
