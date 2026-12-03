@@ -11,6 +11,12 @@
 
 {{REPORT_QUOTE}}
 
+### 回報來源
+
+| 網址 | host | 抓取結果 |
+| ---- | ---- | -------- |
+{{REPORT_SOURCE_ROWS}}
+
 ## 症狀
 
 {{SYMPTOM}}
