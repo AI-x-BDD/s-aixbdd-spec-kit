@@ -918,19 +918,20 @@ analysis.md 的 <問題編號> 標出由 <處理 Skill> 處理。
 2. 不用於已決定要做的功能：直接用步驟 2 的 `s-specify`（P2）。
 3. 不用於只需訪談釐清需求的情況（改用 `clarify`），也不用於錯誤回報（改用第 10 節）。
 
-報告放在 `specs/ideas/<slug>/assessment.md`。`idea-assess` 評估過程中不提問（沒有構想或報告已存在時除外），只寫報告目錄，不執行 `s-specify`。
+報告放在 `specs/ideas/<slug>/`，共 5 個檔案：`intake.md`、`research.md`、`problem.md`、`concept.md`、`decision.md`。`idea-assess` 依序執行 5 個指令（`idea-intake`、`idea-research`、`idea-define`、`idea-shape`、`idea-decide`），評估過程中不提問（沒有構想或報告已存在時除外），只寫報告目錄，不執行 `s-specify`。
 
 ### 11.2 步驟
 
-1. `idea-assess`（I1）：寫 `assessment.md`，回報結論、推薦方案與整體證據信心。
-   - 報告已存在、提示詞沒有指明時：`idea-assess` 問你要覆寫還是改用新 slug。你選一種。
+1. `idea-assess`（I1）：依序執行 5 個 `idea-*` 指令，寫出 5 個檔案，回報結論、推薦方案與整體證據信心。
+   - 報告已存在、提示詞沒有指明時：`idea-assess` 只詢問一次，問你要覆寫還是改用新 slug。你選一種。
+   - 單獨重跑某一步時，直接用對應的 `idea-*` 指令。指令會詢問是否覆寫，並提醒下游檔案可能要重跑。
    - 結論為 go：進第 2 步。
-   - 結論為 needs-clarification：你回答報告列出的阻擋問題，再用 I1r 帶著回答重新執行 `idea-assess`。
-   - 結論為 kill：結束這個流程。決定性理由留在 `assessment.md`。要另提構想時，用新 slug 從第 1 步重新開始。
-2. 決定是否採用（I2）：你讀報告，決定要不要做。
+   - 結論為 needs-clarification：你回答 `decision.md` 列出的阻擋問題，再用 I1r 修改阻擋問題標出的檔案，並依序重跑該檔案之後的 `idea-*` 指令（例如改 `problem.md` 後，重跑 `idea-shape`、`idea-decide`）。
+   - 結論為 kill：結束這個流程。決定性理由留在 `decision.md`。要另提構想時，用新 slug 從第 1 步重新開始。
+2. 決定是否採用（I2）：你讀 `decision.md`，決定要不要做。
    - 採用時：依下列順序接回第 4 節。
-     1. 貼 P0 開新迭代。P0 的「本次功能」改寫成「見 specs/ideas/{IDEA_SLUG}/assessment.md 的交接摘要」，把實際貼的內容記進迭代紀錄（9.0「固定環境」）。在第 5 節新增本次的一列。
-     2. 貼上 `assessment.md` 判定段「交接給 `s-specify`」的指令區塊，代替 P2。延續既有系統時，在指令最後加一行「相容邊界：{COMPAT}」。貼上的指令會執行 `s-specify`，產出 `spec.md`。
+     1. 貼 P0 開新迭代。P0 的「本次功能」改寫成「見 specs/ideas/{IDEA_SLUG}/decision.md 的交接摘要」，把實際貼的內容記進迭代紀錄（9.0「固定環境」）。在第 5 節新增本次的一列。
+     2. 貼上 `decision.md`「交接給 `s-specify`」的指令區塊，代替 P2。延續既有系統時，在指令最後加一行「相容邊界：{COMPAT}」。貼上的指令會執行 `s-specify`，產出 `spec.md`。
      3. 請 agent 做步驟 2 的「結束後的檢查」，寫進迭代紀錄。之後從步驟 3 繼續。
    - 不採用時：結束這個流程。
 
@@ -953,13 +954,13 @@ Slug：{IDEA_SLUG}（沒有時寫「由 idea-assess 擬定」）
 不 commit，不執行 s-specify。依 SOP 回報結論後停下來。
 ```
 
-#### I1r 重新評估（第 1 步結論為 needs-clarification 時）
+#### I1r 修改檔案後重跑（第 1 步結論為 needs-clarification 時）
 
 ```text
-請重新執行 runbook 第 11 節步驟 1：讀取 .agents/skills/idea-assess/SKILL.md 並依其 SOP 重新評估 slug {IDEA_SLUG}，覆寫 specs/ideas/{IDEA_SLUG}/assessment.md。
+請重新執行 runbook 第 11 節步驟 1，slug 為 {IDEA_SLUG}：依 specs/ideas/{IDEA_SLUG}/decision.md 的阻擋問題與下列回答，修改阻擋問題標出的檔案；再讀取 .agents/skills/idea-*/SKILL.md，依序重跑該檔案之後的 idea-* 指令（例如改 problem.md 後，重跑 idea-shape、idea-decide），最後必須重跑 idea-decide。
 構想：{IDEA}
 阻擋問題的回答：{ANSWERS}
 不 commit，不執行 s-specify。依 SOP 回報結論後停下來。
 ```
 
-I2 沒有固定提示詞：依 11.2 步驟 2，先貼 P0，再貼 `assessment.md` 判定段的 `s-specify` 指令區塊。
+I2 沒有固定提示詞：依 11.2 步驟 2，先貼 P0，再貼 `decision.md` 的 `s-specify` 指令區塊。

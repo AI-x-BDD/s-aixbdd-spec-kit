@@ -1,11 +1,11 @@
 本 skill（idea-assess）為自建 Skill，含下列來源的衍生內容：
 
 1. GitHub Spec Kit（https://github.com/github/spec-kit ，MIT License，Copyright GitHub, Inc.）
-   （tag v1.4.2）的 assess extension（`extensions/assess`）：構想評估的 5 個階段（intake、research、
-   define、shape、decide）、反對這個構想的證據、go／needs-clarification／kill 判定與評分準則的概念。
-   評估報告範例 `templates/assessment.example.md` 改寫自以該版本 5 個命令實際產生的 5 份報告。
-   SOP、`rules/` 下的 RuleFile、`templates/assessment.md` 樣板組，以及合成單一報告、網頁抓取限制、
-   判定段選段、結論門檻等做法為重新撰寫，未直接複製上述專案的檔案。
+   （tag v1.4.2）的 assess extension（`extensions/assess`）：構想評估依 intake、research、define、
+   shape、decide 5 個階段依序執行的流程概念。
+   本 Skill 只依序執行 `idea-intake`、`idea-research`、`idea-define`、`idea-shape`、`idea-decide`；
+   各階段的衍生內容（樣板組、RuleFile 與 SOP）記載於各 Skill 目錄的 LICENSE。
+   SOP 為重新撰寫，未直接複製上述專案的檔案。
 
 以下依授權要求，保留其原始授權全文。
 
