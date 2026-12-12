@@ -22,6 +22,18 @@
 
 > `.claude/skills/`、`.agents/skills/`、`VERSION` 是《AI x BDD》課程平台抓取與展示 skills 的固定位置，請勿更名、搬移或刪除。
 
+## 道館三完成條件對照
+
+依 [`docs/挑戰3/readme.md`](docs/挑戰3/readme.md)「道館三完成條件」逐點列出證據位置。
+
+1. **第一題八支主要 Skills**：[`.claude/skills/`](.claude/skills/) 下的 `s-specify`（題目的 `/specify`）、`technical-research`、`system-analysis`、`api-plan`、`data-plan`、`ui-plan`、`tasks`、`implement`。`system-analysis` 依 Wave 委派三支 Planner。
+2. **第二題三支輔助 Skills**：[`.claude/skills/`](.claude/skills/) 下的 `constitution`、`analyze`，以及題目的 `/clarify`：`clarify`（上游原樣，負責提問）與 `clarify-over-specs`（自建，負責把答案寫回 `spec.md`）。憲法檔在 [`.agents/constitution/`](.agents/constitution/)。
+3. **第三題前後端系統**：原始碼在 [`apps/equipment-loan/`](apps/equipment-loan/)，執行方式見 [`apps/equipment-loan/README.md`](apps/equipment-loan/README.md)。
+4. **5～10 次迭代紀錄**：共 6 次，紀錄在 [`docs/iterations/iter-1.md`](docs/iterations/iter-1.md)～[`iter-6.md`](docs/iterations/iter-6.md)，每次的 spec、研究、系統分析、tasks 與 analysis 在 `specs/003-equipment-loan-booking/`～`specs/008-overdue-discord-notification/`。
+5. **`/skill-engineering` 優化紀錄與 git commits**：[`specs/skill-engineering/`](specs/skill-engineering/)（根因報告、工程藍圖、驗收結果）；優化 commit 的訊息寫明問題、預期、根因、修改部位與重跑結果，例如 `6669ebd`。
+6. **SDD workflow 優化紀錄**：[`docs/report/SDD流程不足總整理.md`](docs/report/SDD流程不足總整理.md)，寫出每個流程不足發生在哪一步、造成的影響與已嘗試的優化。
+7. **第四題新 Skill**：[`.claude/skills/notification-plan/`](.claude/skills/notification-plan/)，放在 `system-analysis` 與三支 Planner 之後、`tasks` 之前；問題、加入位置、實際執行結果與前後比較見 [`docs/iterations/iter-6-ab-比較.md`](docs/iterations/iter-6-ab-比較.md)。
+
 ## Skills
 
 | Skill | 來源 | 說明 |
