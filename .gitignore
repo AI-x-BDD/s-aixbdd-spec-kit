@@ -6,3 +6,14 @@ docs/tmp/
 
 # 自動模式的狀態檔與紀錄（scripts/auto-mode.sh）
 .auto/
+
+# 介紹影片的錄影與合成產物（可由 apps/equipment-loan/video-capture/ 重新產生）
+docs/video/production/raw/
+docs/video/production/out/
+docs/video/production/narration/
+apps/equipment-loan/video-capture/motion/node_modules/
+apps/equipment-loan/video-capture/motion/public/audio/
+apps/equipment-loan/video-capture/motion/public/shots/
+apps/equipment-loan/video-capture/motion/public/data.json
+apps/equipment-loan/video-capture/motion/public/discord.png
+__pycache__/
